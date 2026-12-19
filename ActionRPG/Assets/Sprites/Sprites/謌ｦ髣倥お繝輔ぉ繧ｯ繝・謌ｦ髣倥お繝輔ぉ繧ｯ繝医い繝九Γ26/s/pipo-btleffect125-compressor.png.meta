@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 6872caa40ccea4310ba5cf25c77c6abb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4056599217476419568
+    second: pipo-btleffect125-compressor_0
+  - first:
+      213: 8830276838733882616
+    second: pipo-btleffect125-compressor_1
+  - first:
+      213: 8528865346928622570
+    second: pipo-btleffect125-compressor_2
+  - first:
+      213: -5770616647050517272
+    second: pipo-btleffect125-compressor_3
+  - first:
+      213: -2378498090810928474
+    second: pipo-btleffect125-compressor_4
+  - first:
+      213: -1446637479242078185
+    second: pipo-btleffect125-compressor_5
+  - first:
+      213: 2066516318278569621
+    second: pipo-btleffect125-compressor_6
+  - first:
+      213: -1409418891587786703
+    second: pipo-btleffect125-compressor_7
+  - first:
+      213: -6961704338589999299
+    second: pipo-btleffect125-compressor_8
+  - first:
+      213: 1841831739866932419
+    second: pipo-btleffect125-compressor_9
+  - first:
+      213: 7980254787544793936
+    second: pipo-btleffect125-compressor_10
+  - first:
+      213: -7025335117595704640
+    second: pipo-btleffect125-compressor_11
+  - first:
+      213: -3894662281973744541
+    second: pipo-btleffect125-compressor_12
+  - first:
+      213: 4100822221597367742
+    second: pipo-btleffect125-compressor_13
+  - first:
+      213: -5583207564522935118
+    second: pipo-btleffect125-compressor_14
+  - first:
+      213: 2681395557166389331
+    second: pipo-btleffect125-compressor_15
+  - first:
+      213: -8544259097282638539
+    second: pipo-btleffect125-compressor_16
+  - first:
+      213: -5651516854882179193
+    second: pipo-btleffect125-compressor_17
+  - first:
+      213: 1867990101171304332
+    second: pipo-btleffect125-compressor_18
+  - first:
+      213: -2846407691706497117
+    second: pipo-btleffect125-compressor_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_0
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1082
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010c036218014b7c0800000000000000
+      internalID: -4056599217476419568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_1
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1089
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4a71100027b8a70800000000000000
+      internalID: 8830276838733882616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1060
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebb1dc58dd9c5670800000000000000
+      internalID: 8528865346928622570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_3
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1089
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e42999cbb6aaefa0800000000000000
+      internalID: -5770616647050517272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1082
+        width: 48
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a215469690edfed0800000000000000
+      internalID: -2378498090810928474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_5
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1011
+        width: 137
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718620390e28cebe0800000000000000
+      internalID: -1446637479242078185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1057
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59eca8184adbdac10800000000000000
+      internalID: 2066516318278569621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_7
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1023
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1386f2b4cfcb07ce0800000000000000
+      internalID: -1409418891587786703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_8
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1037
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f1c0be9ce036f90800000000000000
+      internalID: -6961704338589999299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_9
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1058
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4eece75308f8910800000000000000
+      internalID: 1841831739866932419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 126
+        width: 640
+        height: 835
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053c7b4b27f8fbe60800000000000000
+      internalID: 7980254787544793936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 65
+        width: 150
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c281afaeeef08e90800000000000000
+      internalID: -7025335117595704640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_12
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 65
+        width: 300
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cb7d21a4163f9c0800000000000000
+      internalID: -3894662281973744541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_13
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 96
+        width: 150
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdd65d551c09e830800000000000000
+      internalID: 4100822221597367742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 154
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc26591d467482b0800000000000000
+      internalID: -5583207564522935118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_15
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 81
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35896377d0b363520800000000000000
+      internalID: 2681395557166389331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_16
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 154
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d8195de91bc6980800000000000000
+      internalID: -8544259097282638539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_17
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 0
+        width: 148
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7876d9e0d57c191b0800000000000000
+      internalID: -5651516854882179193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_18
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 0
+        width: 31
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87f248991f6ce910800000000000000
+      internalID: 1867990101171304332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect125-compressor_19
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 0
+        width: 149
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a705e909478f78d0800000000000000
+      internalID: -2846407691706497117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pipo-btleffect125-compressor_0: -4056599217476419568
+      pipo-btleffect125-compressor_1: 8830276838733882616
+      pipo-btleffect125-compressor_10: 7980254787544793936
+      pipo-btleffect125-compressor_11: -7025335117595704640
+      pipo-btleffect125-compressor_12: -3894662281973744541
+      pipo-btleffect125-compressor_13: 4100822221597367742
+      pipo-btleffect125-compressor_14: -5583207564522935118
+      pipo-btleffect125-compressor_15: 2681395557166389331
+      pipo-btleffect125-compressor_16: -8544259097282638539
+      pipo-btleffect125-compressor_17: -5651516854882179193
+      pipo-btleffect125-compressor_18: 1867990101171304332
+      pipo-btleffect125-compressor_19: -2846407691706497117
+      pipo-btleffect125-compressor_2: 8528865346928622570
+      pipo-btleffect125-compressor_3: -5770616647050517272
+      pipo-btleffect125-compressor_4: -2378498090810928474
+      pipo-btleffect125-compressor_5: -1446637479242078185
+      pipo-btleffect125-compressor_6: 2066516318278569621
+      pipo-btleffect125-compressor_7: -1409418891587786703
+      pipo-btleffect125-compressor_8: -6961704338589999299
+      pipo-btleffect125-compressor_9: 1841831739866932419
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: 7f3cba55a512245e6a4c10a48206f758
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1985663669168725571
+    second: pipo-btleffect190_640_0
+  - first:
+      213: -5445011653640962320
+    second: pipo-btleffect190_640_1
+  - first:
+      213: -4005525458576859592
+    second: pipo-btleffect190_640_2
+  - first:
+      213: 165022108308329119
+    second: pipo-btleffect190_640_3
+  - first:
+      213: -7381025849159165277
+    second: pipo-btleffect190_640_4
+  - first:
+      213: 2093355595176681579
+    second: pipo-btleffect190_640_5
+  - first:
+      213: -8884166308269044296
+    second: pipo-btleffect190_640_6
+  - first:
+      213: -83878678193649547
+    second: pipo-btleffect190_640_7
+  - first:
+      213: -1150809653556642536
+    second: pipo-btleffect190_640_8
+  - first:
+      213: 9124677659312329062
+    second: pipo-btleffect190_640_9
+  - first:
+      213: 641534171487578147
+    second: pipo-btleffect190_640_10
+  - first:
+      213: -4961018551675376840
+    second: pipo-btleffect190_640_11
+  - first:
+      213: -27722329660582077
+    second: pipo-btleffect190_640_12
+  - first:
+      213: -5138060091939398815
+    second: pipo-btleffect190_640_13
+  - first:
+      213: 2331133487860446671
+    second: pipo-btleffect190_640_14
+  - first:
+      213: 4509941309114620946
+    second: pipo-btleffect190_640_15
+  - first:
+      213: 3571629635672838270
+    second: pipo-btleffect190_640_16
+  - first:
+      213: -4564395758962539324
+    second: pipo-btleffect190_640_17
+  - first:
+      213: 735465128011732307
+    second: pipo-btleffect190_640_18
+  - first:
+      213: 684358009877815372
+    second: pipo-btleffect190_640_19
+  - first:
+      213: -7705117926363396811
+    second: pipo-btleffect190_640_20
+  - first:
+      213: 6242416517592954522
+    second: pipo-btleffect190_640_21
+  - first:
+      213: 3465715469127646529
+    second: pipo-btleffect190_640_22
+  - first:
+      213: 7327420153144750687
+    second: pipo-btleffect190_640_23
+  - first:
+      213: -1818889778317876864
+    second: pipo-btleffect190_640_24
+  - first:
+      213: -3803472184971388019
+    second: pipo-btleffect190_640_25
+  - first:
+      213: -5856927273718748670
+    second: pipo-btleffect190_640_26
+  - first:
+      213: 3852871425816625002
+    second: pipo-btleffect190_640_27
+  - first:
+      213: -5488637722152337649
+    second: pipo-btleffect190_640_28
+  - first:
+      213: -1466187091573452124
+    second: pipo-btleffect190_640_29
+  - first:
+      213: -7680173387944297092
+    second: pipo-btleffect190_640_30
+  - first:
+      213: -4283093321028297610
+    second: pipo-btleffect190_640_31
+  - first:
+      213: -8276588533271969065
+    second: pipo-btleffect190_640_32
+  - first:
+      213: -2087438243075803129
+    second: pipo-btleffect190_640_33
+  - first:
+      213: -7416218529494963639
+    second: pipo-btleffect190_640_34
+  - first:
+      213: 7670645886071573649
+    second: pipo-btleffect190_640_35
+  - first:
+      213: 2934634836820257317
+    second: pipo-btleffect190_640_36
+  - first:
+      213: 727277198738019780
+    second: pipo-btleffect190_640_37
+  - first:
+      213: -498024707943961809
+    second: pipo-btleffect190_640_38
+  - first:
+      213: 8932413471935062364
+    second: pipo-btleffect190_640_39
+  - first:
+      213: 5558959479783940639
+    second: pipo-btleffect190_640_40
+  - first:
+      213: -1082234311643282101
+    second: pipo-btleffect190_640_41
+  - first:
+      213: 2716274799846522118
+    second: pipo-btleffect190_640_42
+  - first:
+      213: -1166063766017448579
+    second: pipo-btleffect190_640_43
+  - first:
+      213: 6891213300541586026
+    second: pipo-btleffect190_640_44
+  - first:
+      213: 1881474735670137054
+    second: pipo-btleffect190_640_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 1280
+        height: 1840
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1acc3d9618174e0800000000000000
+      internalID: -1985663669168725571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_1
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 554
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe3edaffbe6f64b0800000000000000
+      internalID: -5445011653640962320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 479
+        width: 425
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e1ebe41d38968c0800000000000000
+      internalID: -4005525458576859592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_3
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 540
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92ddc1bbb64a4200800000000000000
+      internalID: 165022108308329119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_4
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 523
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa54e6b814519990800000000000000
+      internalID: -7381025849159165277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_5
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 479
+        width: 177
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60251f92d71d0d10800000000000000
+      internalID: 2093355595176681579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd412e10d915b480800000000000000
+      internalID: -8884166308269044296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_7
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 479
+        width: 81
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578c90e59c006def0800000000000000
+      internalID: -83878678193649547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 479
+        width: 80
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d7aa3a7b08700f0800000000000000
+      internalID: -1150809653556642536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_9
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 451
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661114d8cfd51ae70800000000000000
+      internalID: 9124677659312329062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_10
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 423
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328aac21eef27e800800000000000000
+      internalID: 641534171487578147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_11
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 394
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b244f69ebe62bb0800000000000000
+      internalID: -4961018551675376840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_12
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 298
+        width: 137
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3471c3420b28d9ff0800000000000000
+      internalID: -27722329660582077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_13
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 385
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b5759a191f1b8b0800000000000000
+      internalID: -5138060091939398815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_14
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 336
+        width: 69
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc570fb6e89d95020800000000000000
+      internalID: 2331133487860446671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_15
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 299
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c13a7d9b7869e30800000000000000
+      internalID: 4509941309114620946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_16
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 282
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e709987fa3af09130800000000000000
+      internalID: 3571629635672838270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_17
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 304
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c40dbc8d3208a0c0800000000000000
+      internalID: -4564395758962539324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_18
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 283
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35593d323a5e43a00800000000000000
+      internalID: 735465128011732307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_19
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 218
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40e5fdebf35f7900800000000000000
+      internalID: 684358009877815372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_20
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 259
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5358d96c11ce11590800000000000000
+      internalID: -7705117926363396811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_21
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 235
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96b82fbfb481a650800000000000000
+      internalID: 6242416517592954522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_22
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 240
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dfde56bd1b81030800000000000000
+      internalID: 3465715469127646529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_23
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 235
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f523b349ec930b560800000000000000
+      internalID: 7327420153144750687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_24
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 217
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08126cd226102c6e0800000000000000
+      internalID: -1818889778317876864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_25
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 240
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b93bd033a573bc0800000000000000
+      internalID: -3803472184971388019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_26
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 240
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a62b60da308bea0800000000000000
+      internalID: -5856927273718748670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_27
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 223
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f7d0df526287530800000000000000
+      internalID: 3852871425816625002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_28
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 195
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ffc4e521174d3b0800000000000000
+      internalID: -5488637722152337649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_29
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 185
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a25080cb9e07abe0800000000000000
+      internalID: -1466187091573452124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_30
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 188
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dfb26befa8a6590800000000000000
+      internalID: -7680173387944297092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 166
+        width: 13
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c924c31556f84c0800000000000000
+      internalID: -4283093321028297610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_32
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 126
+        width: 86
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2c04a8496a32d80800000000000000
+      internalID: -8276588533271969065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_33
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 120
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708b6e64afde703e0800000000000000
+      internalID: -2087438243075803129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_34
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 177
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a68cc4a8c441990800000000000000
+      internalID: -7416218529494963639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_35
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 127
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c8b15eacb937a60800000000000000
+      internalID: 7670645886071573649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_36
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 123
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a6822f5dae9b820800000000000000
+      internalID: 2934634836820257317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_37
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 157
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5550c42cec71a00800000000000000
+      internalID: 727277198738019780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_38
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 125
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2be1a1ba29a619f0800000000000000
+      internalID: -498024707943961809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_39
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 117
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c516a9d0abe46fb70800000000000000
+      internalID: 8932413471935062364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_40
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 47
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12ef49b134652d40800000000000000
+      internalID: 5558959479783940639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_41
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 11
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4543c2a0a12bf0f0800000000000000
+      internalID: -1082234311643282101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_42
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 21
+        width: 103
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d723df98522b520800000000000000
+      internalID: 2716274799846522118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_43
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 43
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d756311de2f41dfe0800000000000000
+      internalID: -1166063766017448579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_44
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 46
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a7a325cf182af50800000000000000
+      internalID: 6891213300541586026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pipo-btleffect190_640_45
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 0
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed09d79bd475c1a10800000000000000
+      internalID: 1881474735670137054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pipo-btleffect190_640_0: -1985663669168725571
+      pipo-btleffect190_640_1: -5445011653640962320
+      pipo-btleffect190_640_10: 641534171487578147
+      pipo-btleffect190_640_11: -4961018551675376840
+      pipo-btleffect190_640_12: -27722329660582077
+      pipo-btleffect190_640_13: -5138060091939398815
+      pipo-btleffect190_640_14: 2331133487860446671
+      pipo-btleffect190_640_15: 4509941309114620946
+      pipo-btleffect190_640_16: 3571629635672838270
+      pipo-btleffect190_640_17: -4564395758962539324
+      pipo-btleffect190_640_18: 735465128011732307
+      pipo-btleffect190_640_19: 684358009877815372
+      pipo-btleffect190_640_2: -4005525458576859592
+      pipo-btleffect190_640_20: -7705117926363396811
+      pipo-btleffect190_640_21: 6242416517592954522
+      pipo-btleffect190_640_22: 3465715469127646529
+      pipo-btleffect190_640_23: 7327420153144750687
+      pipo-btleffect190_640_24: -1818889778317876864
+      pipo-btleffect190_640_25: -3803472184971388019
+      pipo-btleffect190_640_26: -5856927273718748670
+      pipo-btleffect190_640_27: 3852871425816625002
+      pipo-btleffect190_640_28: -5488637722152337649
+      pipo-btleffect190_640_29: -1466187091573452124
+      pipo-btleffect190_640_3: 165022108308329119
+      pipo-btleffect190_640_30: -7680173387944297092
+      pipo-btleffect190_640_31: -4283093321028297610
+      pipo-btleffect190_640_32: -8276588533271969065
+      pipo-btleffect190_640_33: -2087438243075803129
+      pipo-btleffect190_640_34: -7416218529494963639
+      pipo-btleffect190_640_35: 7670645886071573649
+      pipo-btleffect190_640_36: 2934634836820257317
+      pipo-btleffect190_640_37: 727277198738019780
+      pipo-btleffect190_640_38: -498024707943961809
+      pipo-btleffect190_640_39: 8932413471935062364
+      pipo-btleffect190_640_4: -7381025849159165277
+      pipo-btleffect190_640_40: 5558959479783940639
+      pipo-btleffect190_640_41: -1082234311643282101
+      pipo-btleffect190_640_42: 2716274799846522118
+      pipo-btleffect190_640_43: -1166063766017448579
+      pipo-btleffect190_640_44: 6891213300541586026
+      pipo-btleffect190_640_45: 1881474735670137054
+      pipo-btleffect190_640_5: 2093355595176681579
+      pipo-btleffect190_640_6: -8884166308269044296
+      pipo-btleffect190_640_7: -83878678193649547
+      pipo-btleffect190_640_8: -1150809653556642536
+      pipo-btleffect190_640_9: 9124677659312329062
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
